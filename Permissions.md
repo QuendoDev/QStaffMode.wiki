@@ -10,7 +10,37 @@
 | qstaffmode.randomtp | General permission for tping randomly. |
 | qstaffmode.staffchat | General permission for using staffchat. |
 | qstaffmode.stafflist | General permission for opening stafflist main menu. |
-| qstaffmode.stafflist.availablestaff | General permission for opening available staff menu. |qstaffmode.commands.gamemode.*
+| qstaffmode.stafflist.availablestaff | General permission for opening available staff menu. |
 | qstaffmode.stafflist.unavailablestaff | General permission for opening unavailable staff menu. |
-| qstaffmode.stafflist.unavailablestaff | General permission for opening unavailable staff menu. |
-| qstaffmode.stafflist.unavailablestaff | General permission for opening unavailable staff menu. |
+| qstaffmode.commands.gamemode.* | /gamemode full command. |
+| qstaffmode.commands.gamemode.adventure | Gamemode adventure command. |
+| qstaffmode.commands.gamemode.creative | Gamemode creative command. |
+| qstaffmode.commands.gamemode.spectator | Gamemode spectator command. |
+| qstaffmode.commands.gamemode.survival | Gamemode survival command. |
+| qstaffmode.commands.gamemode.adventure.others | Changing gamemode of other players to adventure command. |
+| qstaffmode.commands.gamemode.creative.others | Changing gamemode of other players to creative command. |
+| qstaffmode.commands.gamemode.spectator.others | Changing gamemode of other players to spectator command. |
+| qstaffmode.commands.gamemode.survival.others | Changing gamemode of other players to survival command. |
+| qstaffmode.commands.chat.* | /chat command. |
+| qstaffmode.commands.chat.lock | /chat lock command. |
+| qstaffmode.commands.chat.unlock | /chat unlock command. |
+| qstaffmode.commands.chat.toggle | /chat toggle command. |
+| qstaffmode.commands.chat.clear | /chat clear command. |
+| qstaffmode.commands.chat.slowmode | /chat slowmode command. |
+| qstaffmode.chat.lock.bypass | Bypass the disabled chat. |
+| qstaffmode.chat.slowmode.bypass | Bypass the slowmoded chat. |
+| qstaffmode.commands.main.*: | /qstaffmode command. |
+| qstaffmode.commands.main.info: | /qstaffmode info command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+
