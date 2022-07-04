@@ -29,18 +29,35 @@
 | qstaffmode.commands.chat.slowmode | /chat slowmode command. |
 | qstaffmode.chat.lock.bypass | Bypass the disabled chat. |
 | qstaffmode.chat.slowmode.bypass | Bypass the slowmoded chat. |
-| qstaffmode.commands.main.*: | /qstaffmode command. |
-| qstaffmode.commands.main.info: | /qstaffmode info command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
-| qstaffmode.commands.chat.slowmode: | /chat slowmode command. |
+| qstaffmode.commands.main.* | /qstaffmode command. |
+| qstaffmode.commands.main.info | /qstaffmode info command. |
+| qstaffmode.commands.fly.* | /fly [on/off] command. |
+| qstaffmode.commands.fly.toggle | /fly command. |
+| qstaffmode.commands.fly.on | /fly on command. |
+| qstaffmode.commands.fly.off | /fly off command. |
+| qstaffmode.commands.freeze | /freeze command. |
+| qstaffmode.frozendisconnect | Permission to get noticed when a player desconnects while frozen. |
+| qstaffmode.bypass.freeze | Bypass being frozen. |
+| qstaffmode.commands.invsee | /invsee command. |
+| qstaffmode.bypass.inspect | Bypass being inspected. |
+| qstaffmode.commands.teleport | /s <player> command. |
+| qstaffmode.commands.staffchat.* | /staffchat [on/off] command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.on | /staffchat on command. |
+| qstaffmode.commands.staffchat.off | /staffchat off command. |
+| qstaffmode.staffchat.read | Read staffchat messages. |
+| qstaffmode.commands.staffmode | /staff command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+
 
