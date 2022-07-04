@@ -1,9 +1,9 @@
 ![QStaffMode](https://media.discordapp.net/attachments/689248760437538845/987134304230449152/QSTAFFMODE.png)
 
 
-In this wiki you will find a list of features, commands, permissions, original files and tutorial for using the API. Also you will find a list of all the PlaceHolderAPI variables of the plugin. I you need help with something you can join my discord!        
+In this wiki you will find a list of features, commands, permissions, original files and tutorial for using the API. Also you will find a list of all the PlaceHolderAPI variables of the plugin. I you need help with something you can join my discord!    
 
-![Discord](https://img.shields.io/discord/640694208532971520?color=%23800080&label=Quendo%20Plugins&logo=Discord)
+https://discord.gg/y6X66br    
 
 # Description.
 The recode of KStaffMode, called QStaffMode, is a moderation plugin that makes easier to the staff to make their work, by adding a staff-mode, a staff-chat and some other features and commands.
