@@ -1,0 +1,1 @@
+![Spigot downloads](http://badge.henrya.org/spigotbukkit/downloads?spigot=73301&color=green&name=Total_downloads)
