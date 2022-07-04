@@ -47,17 +47,31 @@
 | qstaffmode.commands.staffchat.off | /staffchat off command. |
 | qstaffmode.staffchat.read | Read staffchat messages. |
 | qstaffmode.commands.staffmode | /staff command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
-| qstaffmode.commands.staffchat.toggle | /staffchat command. |
+| qstaffmode.useitems | Without this you can't use any item of staffmode. |
+| qstaffmode.items.inspect | Use the inspect item. |
+| qstaffmode.items.freeze | Use the freeze item. |
+| qstaffmode.items.navigator | Use the navigator item. |
+| qstaffmode.items.stafflist | Use the stafflist item. |
+| qstaffmode.items.vanish | Use the vanish item. |
+| qstaffmode.items.fly | Use the fly item. |
+| qstaffmode.items.randomtp | Use the randomtp item. |
+| qstaffmode.items.kbfishingrod | Use the fishing rod. |
+| qstaffmode.commands.vanish.* | /vanish [on/off] command. |
+| qstaffmode.commands.vanish.toggle | /vanish command. |
+| qstaffmode.commands.vanish.on | /vanish on command. |
+| qstaffmode.commands.vanish.off | /vanish off command. |
+| qstaffmode.bypass.vanish | Bypass vanish (see people vanished). |
+| qstaffmode.data.save | Saves player's data on quit/kick. |
+| qstaffmode.data.read | Reads player's data on join. |
+| qstaffmode.staffmode.autoenable | Permission for auto-enabling staffmode if the option in config is true. |
+| qstaffmode.staffmode.keepflying | Permission for keeping fly enabled when disabled staffmode. |
+| qstaffmode.message.enabledstaffmode | Permission for receiving a message when someone enters/quits staffmode. |
+| qstaffmode.staff | This will add the player to the stafflist. |
+| qstaffmode.menu.availablestaff.open | Open the menu with all staff in staffmode. |
+| qstaffmode.menu.availablestaff.teleport | When clicking the head of a player in the menu of staffs in staffmode, you get teleported too him. |
+| qstaffmode.menu.unavailablestaff.open | Open the menu with all staff playing. |
+| qstaffmode.menu.unavailablestaff.teleport | When clicking the head of a player in the menu of staffs playing, you get teleported too him. |
+| qstaffmode.silentchest | Can open chests without making sound/animation when vanished. |
+
 
 
