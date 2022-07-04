@@ -1,7 +1,5 @@
 ![QStaffMode](https://media.discordapp.net/attachments/689248760437538845/987134304230449152/QSTAFFMODE.png)
 
-![Spigot downloads](http://badge.henrya.org/spigotbukkit/downloads?spigot=73301&color=green&name=Total_downloads)
-
 
 In this wiki you will find a list of features, commands, permissions, original files and tutorial for using the API. Also you will find a list of all the PlaceHolderAPI variables of the plugin. I you need help with something you can join my discord!        
 
