@@ -1,1 +1,1 @@
-![Spigot downloads](http://badge.henrya.org/spigotbukkit/downloads?spigot=73301&color=green&name=Total_downloads)
+![Spigot downloads](http://badge.henrya.org/spigotbukkit/downloads?spigot=73301&color=green&name=Total_downloads) ![Discord](https://img.shields.io/discord/640694208532971520?color=%23800080&label=Quendo%20Plugins&logo=Discord)
