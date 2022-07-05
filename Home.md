@@ -35,6 +35,7 @@ The recode of KStaffMode, called QStaffMode, is a moderation plugin that makes e
 - [Permission List](Permissions)
 - [PlaceholderAPI variables](Custom-PlaceholderAPI-variables)
 - [Files and translations](Files-and-translations)
+- [API Usage](API-Usage)
 
 # To-Do.
 - Bungee-mode
