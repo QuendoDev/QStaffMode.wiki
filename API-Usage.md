@@ -35,3 +35,11 @@ public class Example extends JavaPlugin {
 
 # Method list
 
+| Method | Parameters | Return value | Description |
+| ------------- | ------------- | ------------- |------------- |
+| isInStaffMode () | Player | boolean | Plugin core checks if the player is in staff-mode and it returns that value. |
+| isFrozen () | Player | boolean | Plugin core checks if the player is frozen and it returns that value. |
+| isVanished () | Player | boolean | Plugin core checks if the player is vanished and it returns that value. |
+| isFlying () | Player | boolean | Plugin core checks if the player is flying and it returns that value. |
+| isInStaffChat () | Player | boolean | Plugin core checks if the player is in staff-chat and it returns that value. |
+| getSavedLocation () | Player | Location | Plugin core checks if the player is in staffmode and returns the location where he enabled it. |
