@@ -11,7 +11,7 @@ The recode of KStaffMode, called QStaffMode, is a moderation plugin that makes e
 # Features.
 - Multiversion (1.8-1.19).
 - StaffMode.
-- Vanish (enable/diable option).
+- Vanish (enable/disable option).
 - Fly.
 - InventorySee.
 - InspectItem.
