@@ -10,25 +10,25 @@
 - Now you have to put the api as a dependency in your maven project, so open `pom.xml` and add:
 
 ```xml
-  <dependency>
-       <groupId>com.quendo</groupId>
-       <artifactId>qstaffmode-api</artifactId>
-       <version>1.2.0</version>
-       <scope>compile</scope>
-  </dependency>
+<dependency>
+     <groupId>com.quendo</groupId>
+     <artifactId>qstaffmode-api</artifactId>
+     <version>1.2.0</version>
+     <scope>compile</scope>
+</dependency>
 ```
 
 - With the dependency loaded, now you can start using the API. First of all, create an instance of the QStaffModeAPI class, in the example I will use the onEnable method of the main class of a JavaPlugin, but you can make it wherever you want (not recommended to create lot of instances, just create one and access it with a getter).
 
 ```java
-  public class Example extends JavaPlugin {
+public class Example extends JavaPlugin {
        
-        @Getter private QStaffModeAPI qstaffmodeAPI;
+      @Getter private QStaffModeAPI qstaffmodeAPI;
 
-        public void onEnable () {
-                this.qstaffmodeAPI = new QStaffModeAPI (this);
-        }
-  }
+      public void onEnable () {
+              this.qstaffmodeAPI = new QStaffModeAPI (this);
+      }
+}
 ```
 
 - Now if you call your `getQstaffmodeAPI()` method, you will have access to all the posible functions of the API.
