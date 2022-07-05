@@ -33,7 +33,7 @@ The recode of KStaffMode, called QStaffMode, is a moderation plugin that makes e
 # More information.
 - [Command List](Commands)
 - [Permission List](Permissions)
-- [PlaceholderAPI variables](Custom PlaceholderAPI variables)
+- [PlaceholderAPI variables](Custom-PlaceholderAPI-variables)
 
 
 # To-Do.
