@@ -32,3 +32,6 @@ public class Example extends JavaPlugin {
 ```
 
 - Now if you call your `getQstaffmodeAPI()` method, you will have access to all the posible functions of the API.
+
+# Method list
+
