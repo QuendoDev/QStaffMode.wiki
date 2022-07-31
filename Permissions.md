@@ -71,6 +71,11 @@
 | qstaffmode.menu.availablestaff.teleport | When clicking the head of a player in the menu of staffs in staffmode, you get teleported too him. |
 | qstaffmode.menu.unavailablestaff.open | Open the menu with all staff playing. |
 | qstaffmode.menu.unavailablestaff.teleport | When clicking the head of a player in the menu of staffs playing, you get teleported too him. |
+| qstaffmode.menu.tp.mining | When clicking the item opens the player selection menu. |
+| qstaffmode.menu.tp.teleport | When clicking the head of a player in the menu of players in mining layers, you get teleported too him. |
+| qstaffmode.menu.tp.random | When clicking the item, you get teleported to a random player. |
+| qstaffmode.tpmenu | Can open the tp selection menu. |
+| qstaffmode.tpmenu.mining | Can open the menu with all players in mining capes. |
 | qstaffmode.silentchest | Can open chests without making sound/animation when vanished. |
 
 
