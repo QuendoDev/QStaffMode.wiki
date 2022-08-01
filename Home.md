@@ -9,26 +9,27 @@ https://discord.gg/y6X66br
 The recode of KStaffMode, called QStaffMode, is a moderation plugin that makes easier to the staff to make their work, by adding a staff-mode, a staff-chat and some other features and commands.
 
 # Features.
-- Multiversion (1.8-1.19).
-- StaffMode.
-- Vanish (enable/disable option).
-- Fly.
-- InventorySee.
-- InspectItem.
-- RandomTeleport.
-- Freeze.
-- Navigator (like WorldEdit, but without it).
-- Fully customizable messages.
-- Fully customizable items.
-- Fully customizable menus.
-- Fully customizble scoreboard.
-- StaffChat.
-- StaffList (playing and in staffmode).
-- Changing gamemode with commands.
-- Read and save data of a player when joining / quiting (is in staffmode?; is in staffchat?...).
-- PlaceholderAPI support.
-- Silent chests.
-- Chat control commands.
+* Multiversion (1.8-1.19).
+* StaffMode.
+* Vanish (enable/disable option).
+* Fly.
+* InventorySee.
+* InspectItem.
+* Teleport to random players or to players in mining layers (configurable).
+* Freeze.
+* Navigator (like WorldEdit, but without it).
+* Fully customizable messages.
+* Fully customizable items.
+* Fully customizable menus.
+* StaffChat.
+* StaffList (playing and in staffmode).
+* Changing gamemode with commands.
+* Read and save data of a player when joining / quiting (is in staffmode?; is in staffchat?...).
+* Scoreboard (editable).
+* PlaceholderAPI support.
+* Silent chests.
+* Chat control commands.
+* Find Xrayers helper.
 
 # More information.
 - [Command List](Commands)
