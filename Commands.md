@@ -5,6 +5,7 @@
 | Command | Aliases | Permission | Description |
 | --- | --- | --- | --- |
 | qstaffmode info | qsm [author, version] | qstaffmode.commands.main.info | Get the info of this plugin.
+| qstaffmode reload | qsm [rl] | qstaffmode.commands.main.reload | Reload the config of this plugin.
 | staffmode | staff, sm, mod, admin, h | qstaffmode.commands.staffmode | Enables the staffmode for the executor.
 
 - Staff-chat commands.
