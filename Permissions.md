@@ -31,6 +31,7 @@
 | qstaffmode.chat.slowmode.bypass | Bypass the slowmoded chat. |
 | qstaffmode.commands.main.* | /qstaffmode command. |
 | qstaffmode.commands.main.info | /qstaffmode info command. |
+| qstaffmode.commands.main.reload | /qstaffmode reload command. |
 | qstaffmode.commands.fly.* | /fly [on/off] command. |
 | qstaffmode.commands.fly.toggle | /fly command. |
 | qstaffmode.commands.fly.on | /fly on command. |
