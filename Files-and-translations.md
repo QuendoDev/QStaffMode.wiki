@@ -1,4 +1,16 @@
 ![Files and translations](https://media.discordapp.net/attachments/689248760437538845/993672820049596486/FILES__TRANSLATIONS.png)
 
-- In this repository you will find all the original files, translated versions by users (you can join my discord if you want to send me some translations) and files with 1.13+ id's.
-- [Files](https://github.com/QuendoDev/PluginFiles/tree/main/QStaffMode)
+- In this repository you will find all the original files, translated versions by users (you can join my discord if you want to send me some translations) and files with 1.13+ id's. [Files](https://github.com/QuendoDev/PluginFiles/tree/main/QStaffMode)
+
+# leaveInformation.yml and staffInformation.yml.
+- This files are used for storing all the plugin data. As the data is not huge usually, in QStaffMode the only storage system available at the moment is YML. 
+- The leaveInformation.yml stores some booleans about the state of every staff when they leave. These are: flying (is the staff flying or not), vanish (is the staff vanished or not), inStaffChat (is the staff in the staffchat or not) and inStaffMode (is the staff in the staffmode or not). When enabling the plugin, all this data is stored as cache, so the joining and quitting events are faster than if the plugin had to read yaml configurations every time, and it only gets saved on the actual file when disabling it.
+- The staffInformation.yml stores some variables about the state of every staff when they enter on the staffmode. There variables are: savedLocation (the location where the staff was before entering staffmode), inventoryItems (the inventory contents as an array of items that the staff had before entering staffmode), armor (the armor contents as an array of items that the staff had before entering staffmode) and the gamemode the player was when entering it. This data is also loaded when enabling the plugin and only saved when disabling the plugin. 
+- **THIS TWO FILES CAN'T BE RELOADED WHEN EXECUTING THE RELOAD COMMAND OF THE PLUGIN, SO DON'T REPORT IT AS A BUG.**
+
+# Configuration and messages files.
+## This files are "bugged" and when creating them some comments are not loaded. Please check the [official repo](https://github.com/QuendoDev/PluginFiles/tree/main/QStaffMode/original) with the official files to check how all the settings and messages work, as in the original files you will find comments explaining them.
+- config.yml is the basic configuration file of the plugin. You have some setting for changing the mechanics of QStaffMode. This file can be reloaded, but there are some options that may bug all the data storage system if you change them without having the server closed. 'autoStaffModeOnJoin' and 'autoEnableBySavedInfo' are those setting that you may not change on runtime or with the server opened. 
+- messages.yml is the file where you can edit the language and the message of literally all the plugin messages excepting the /qstaffmode reload command one, that is predefined in the code. This file can be FULLY reloaded and you can use lots of variables in there.
+- menus.yml and items.yml are some configuration files used for setting up the staffmode items and the menus for all the plugin. You can change them, however keep in mind that it needs to have the original format (so only change the values of the file). These files can be fully reloaded, but changes as staff item registering and menus titles and size won't be loaded if you don't restart your server.
+- scoreboard.yml is a configuration file which sets all the scoreboard values and entries. You can reload it but changes won't take effect until you restart the server, because the scoreboard is being updated every 5 ticks and loading those changes might bug it. 
